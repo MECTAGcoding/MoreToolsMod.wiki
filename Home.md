@@ -3,7 +3,7 @@ Welcome to the MoreToolsMod Wiki!
 _____________________________________________________________________________________
 **Informations to our Mod:**
 
-**- Download (Curse):** http://bitsy.in/b59e7
+**- Download (Curse):** http://bitsy.in/df391
 
 **- Download (MediaFire/Adfly):** http://bitsy.in/e2ad8
 
