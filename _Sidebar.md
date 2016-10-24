@@ -3,4 +3,4 @@
 
 More Infos on Twitter: @mectagcoding
 
-and on Curse: [HERE](https://minecraft.curseforge.com/projects/moretoolsmod-alpha)
+and on Curse: [HERE](https://minecraft.curseforge.com/projects/moretoolsmod-1-7-10-alpha)
